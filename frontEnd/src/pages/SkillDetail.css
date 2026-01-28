@@ -1,0 +1,241 @@
+.skill-detail {
+  display: grid;
+  grid-template-columns: 1fr 350px;
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.skill-detail-main {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.skill-detail-card {
+  padding: 32px;
+}
+
+.skill-detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.skill-badges {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.skill-detail-header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--gray-900);
+}
+
+.skill-price {
+  text-align: center;
+  padding: 16px 24px;
+  background: var(--primary-light);
+  border-radius: var(--radius-lg);
+}
+
+.skill-price .price-value {
+  display: block;
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.skill-price .price-label {
+  font-size: 14px;
+  color: var(--primary-dark);
+}
+
+.skill-meta {
+  display: flex;
+  gap: 32px;
+  margin-bottom: 32px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.meta-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--gray-600);
+}
+
+.skill-description {
+  margin-bottom: 24px;
+}
+
+.skill-description h3 {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.skill-description p {
+  color: var(--gray-600);
+  line-height: 1.8;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+
+.skill-tag {
+  padding: 4px 12px;
+  background: var(--gray-100);
+  color: var(--gray-600);
+  border-radius: 9999px;
+  font-size: 13px;
+}
+
+/* Reviews */
+.reviews-card h3 {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.no-reviews {
+  color: var(--gray-400);
+  text-align: center;
+  padding: 40px;
+}
+
+.reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.review-item {
+  display: flex;
+  gap: 12px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--gray-100);
+}
+
+.review-content {
+  flex: 1;
+}
+
+.review-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.reviewer-name {
+  font-weight: 500;
+}
+
+.review-comment {
+  font-size: 14px;
+  color: var(--gray-600);
+}
+
+/* Teacher Card */
+.teacher-card {
+  position: sticky;
+  top: 88px;
+}
+
+.teacher-card h3 {
+  font-size: 16px;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.teacher-info {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.teacher-info h4 {
+  font-size: 18px;
+  margin: 12px 0 8px;
+}
+
+.teacher-bio {
+  font-size: 14px;
+  color: var(--gray-600);
+  margin-top: 12px;
+}
+
+.teacher-badges {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.teacher-badge {
+  font-size: 24px;
+  background: var(--gray-100);
+  padding: 8px;
+  border-radius: 50%;
+}
+
+/* Booking Form */
+.booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.booking-summary {
+  padding: 16px;
+  background: var(--gray-50);
+  border-radius: var(--radius);
+  text-align: center;
+}
+
+.booking-summary p:first-child {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.booking-summary p:last-child {
+  color: var(--gray-500);
+  font-size: 14px;
+}
+
+.booking-textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--gray-300);
+  border-radius: var(--radius);
+  font-size: 14px;
+  resize: none;
+}
+
+.booking-textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.booking-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+}
+
+@media (max-width: 900px) {
+  .skill-detail {
+    grid-template-columns: 1fr;
+  }
+  
+  .skill-detail-sidebar {
+    order: -1;
+  }
+}
